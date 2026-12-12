@@ -497,8 +497,8 @@ img {
 
 @media (max-width: 600px) {
   .container {
-    padding-left: 18px;
-    padding-right: 18px;
+    padding-left: 16px;
+    padding-right: 16px;
   }
 
   .header-inner {
@@ -516,7 +516,7 @@ img {
   }
 
   .logo-badge {
-    max-width: 240px;
+    max-width: 220px;
   }
 
   .hero h1 {
@@ -529,34 +529,40 @@ img {
   }
 
   .section {
-    padding: 50px 0;
+    padding: 45px 0;
   }
 
   .section-title {
-    font-size: 24px;
+    font-size: 23px;
   }
 
   .services-grid,
-  .gallery-grid,
   .features-grid,
   .booking-wrapper {
     grid-template-columns: 1fr !important;
     width: 100%;
   }
 
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px;
+    width: 100%;
+  }
+
   .gallery-item {
     width: 100%;
-    max-width: 100%;
+    border-radius: 10px;
   }
 
   .gallery-item img {
     width: 100%;
-    height: 185px;
+    height: 120px;
     object-fit: cover;
   }
 
   .gallery-caption {
-    padding: 10px 14px;
-    font-size: 13px;
+    padding: 8px 10px;
+    font-size: 11px;
+    line-height: 1.3;
   }
 }
