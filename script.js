@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const btnMap = document.getElementById('btnMap');
   if (btnMap) {
-    btnMap.href = 'https://maps.app.goo.gl/9k55a7hXPJiHkJTu8'}
+    btnMap.href = 'https://maps.app.goo.gl/K9zshJkFuvLvNAPN6'}
 
   const serviceCards = document.querySelectorAll('.service-card');
   serviceCards.forEach((card) => {
